@@ -1,0 +1,99 @@
+/* PAGE WRAPPER */
+.w-div {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* GAME TITLE */
+.w-div h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #064e3b;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* WORD LIST */
+.word {
+  font-size: 20px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 10px 18px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* GRID CONTAINER */
+.letters {
+  display: grid;
+  gap: 6px;
+  background-color: #f6edb1;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+
+/* CELL BASE */
+.cell {
+  width: 40px;
+  height: 40px;
+  
+
+
+  background: linear-gradient(145deg, #fef3c7, #fde68a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 26px;
+  font-weight: 800;
+  color: #78350f;
+
+  border-radius: 14px;
+  cursor: pointer;
+
+  transition: all 0.15s ease-in-out;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* HOVER EFFECT */
+.cell:hover {
+  transform: scale(1.08);
+  background: linear-gradient(145deg, #fde68a, #fcd34d);
+}
+
+/* CLICK EFFECT */
+.cell:active {
+  transform: scale(0.95);
+}
+
+/* SELECTED CELL */
+.selected {
+  background: linear-gradient(145deg, #60a5fa, #3b82f6);
+  color: white;
+  box-shadow: 0 0 18px rgba(59, 130, 246, 0.8);
+}
+
+/* FOUND CELL */
+.found {
+  background: linear-gradient(145deg, #22c55e, #16a34a);
+  color: white;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.9);
+}
+
+/* FOUND WORD EFFECT */
+.found::after {
+  content: "✓";
+  position: absolute;
+  font-size: 20px;
+}

@@ -1,0 +1,66 @@
+/*
+  Container Styles: Ensure the page fills the viewport, centers content,
+  and applies the background.
+*/
+.first-page-container {
+  /* Set size to fill the entire viewport */
+  width: 100vw;
+  height: 100vh;
+  
+  /* Use Flexbox to perfectly center the button */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* --- ATTRACTIVE BACKGROUND STYLES --- */
+  
+  /* Use a dark, abstract gradient for a game-like atmosphere */
+  background: linear-gradient(135deg, #1f0147 0%, #000000 100%);
+  
+  /* Optional: Add a subtle texture overlay if you prefer */
+  /* background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(135deg, #1f0147 0%, #000000 100%);
+  background-size: 20px 20px, 20px 20px, cover; */
+}
+
+/*
+  Button Styles: Make the 'Start' button large and inviting.
+*/
+.start-button {
+  /* Size and Font */
+  height: 120px;
+  width: 280px; /* Increased width slightly */
+  font-size: 2.5rem; /* Larger font size */
+  font-weight: bold;
+  
+  /* Colors */
+  color: white;
+  background-color: #4CAF50; /* Primary Game Green */
+  border: none;
+  
+  /* Shape and Lift */
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5), /* Stronger shadow for lift */
+              0 0 0 5px rgba(76, 175, 80, 0.4); /* Green glow effect */
+  cursor: pointer;
+  
+  /* Transition for smooth hover effect */
+  transition: all 0.3s ease;
+}
+
+/*
+  Hover and Active Styles: User feedback when interacting with the button.
+*/
+.start-button:hover {
+  background-color: #6d9f71; /* Lighter green on hover */
+  transform: translateY(-5px); /* Lift button on hover */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7),
+              0 0 0 8px rgba(76, 175, 80, 0.6); /* Enhanced shadow/glow */
+}
+
+.start-button:active {
+  transform: translateY(0); /* Press down effect */
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
